@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+*.env
+
+# Generated audit reports and raw API responses
+reports/
+debug/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Local Claude Code settings
+.claude/settings.local.json
