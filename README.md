@@ -93,9 +93,11 @@ This runs mobile and desktop tests, finds the top fixes, compares against any ex
 
 ## Demo
 
-<!-- Add a GIF here, for example: ![Demo](docs/demo.gif) -->
+![Demo](docs/demo.gif)
 
-_Demo GIF coming soon._
+Running /site-audit on a live site: Claude calls the PageSpeed tools and writes a plain-English report.
+
+[Sample report](examples/sample-report.md)
 
 ## Troubleshooting
 
